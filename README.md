@@ -2,7 +2,7 @@
 
 [Browse all game files](https://github.com/1000Flies/tsoup-games/releases/tag/prepared-games-tsoup%21) · [Get the plugin](https://github.com/1000Flies/tsoup/releases/latest)
 
-Each file contains prepared rules for one physical board game. You’ll need your own copy of the game and the [tsoup! plugin for ChatGPT or Claude on Windows](https://github.com/1000Flies/tsoup/releases/latest).
+Download one **.tsoup** file per game. Each contains the prepared rules for your physical copy. You’ll need the [free Windows plugin](https://github.com/1000Flies/tsoup/releases/latest) and a paid ChatGPT or Claude plan.
 
 **Already have the old packages?** Download the new files and import them again. Start a new match to use the updated rules. Saved matches keep their original rules.
 
@@ -15,12 +15,12 @@ Each file contains prepared rules for one physical board game. You’ll need you
 
 ## Choose your game
 
-- [Agricola (Revised Edition) (2016)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Agricola-Revised-Edition-2016.tsoup)
+- [Agricola: Revised Edition (2016)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Agricola-Revised-Edition-2016.tsoup)
 - [Brass: Birmingham (2018)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Brass-Birmingham-2018.tsoup)
 - [Clash of Cultures: Monumental Edition (2021)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Clash-of-Cultures-Monumental-Edition-2021.tsoup)
 - [Commands & Colors: Napoleonics (2010)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Commands-and-Colors-Napoleonics-2010.tsoup)
 - [Concordia Venus (2018)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Concordia-Venus-2018.tsoup)
-- [DUNE Imperium uprising](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/DUNE-Imperium-uprising.tsoup)
+- [Dune: Imperium – Uprising](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/DUNE-Imperium-uprising.tsoup)
 - [Gaia Project (2017)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Gaia-Project-2017.tsoup)
 - [Hansa Teutonica: Big Box (2020)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Hansa-Teutonica-Big-Box-2020.tsoup)
 - [Imperial Struggle (2020)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Imperial-Struggle-2020.tsoup)
@@ -28,7 +28,7 @@ Each file contains prepared rules for one physical board game. You’ll need you
 - [Pax Pamir: Second Edition (2019)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Pax-Pamir-Second-Edition-2019.tsoup)
 - [Polis (2020)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Polis-2020.tsoup)
 - [Scythe (2016)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Scythe-2016.tsoup)
-- [Summoner Wars (Second Edition)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Summoner-Wars-Second-Edition.tsoup)
+- [Summoner Wars: Second Edition](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Summoner-Wars-Second-Edition.tsoup)
 - [Through the Ages: A New Story of Civilization (2015)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Through-the-Ages-A-New-Story-of-Civilization-2015.tsoup)
 - [Triumph & Tragedy: European Balance of Power 1936-1945 (2015)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Triumph-and-Tragedy-European-Balance-of-Power-1936-1945-2015.tsoup)
 - [Twilight Struggle (2005)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Twilight-Struggle-2005.tsoup)
