@@ -1,25 +1,40 @@
 # Prepared games for tsoup!
 
-Pick a game. Download its package. Bring your own board.
+[Browse all game files](https://github.com/1000Flies/tsoup-games/releases/tag/prepared-games-tsoup%21) · [Get the plugin](https://github.com/1000Flies/tsoup/releases/latest)
 
-These are prepared rules packages for **tsoup!**, the free Windows app for playing physical board games with AI opponents.
+Each file contains prepared rules for one physical board game. You’ll need your own copy of the game and the [tsoup! plugin for ChatGPT or Claude on Windows](https://github.com/1000Flies/tsoup/releases/latest).
 
-**New here? Download and install the app first:**
-[Download tsoup! for Windows](https://github.com/1000Flies/tsoup/releases/tag/v0.8.0)
+**Already have the old packages?** Download the new files and import them again. Start a new match to use the updated rules. Saved matches keep their original rules.
 
-**Already have tsoup!? Get your game:**
-[Download prepared games](https://github.com/1000Flies/tsoup-games/releases/tag/prepared-games-tsoup%21)
+## How to play
 
-## How to use a package
+1. Download the **.tsoup** file for your edition. Keep it as it is.
+2. Send **Open tsoup!** in a new desktop chat. In ChatGPT Desktop, use **Codex → This computer**.
+3. Choose **Library → Import package**, select the file and review the preview.
+4. Confirm **Import / update games**, then go to **Play → Create match**.
 
-1. On the prepared-games release page, open **Assets** and choose your game's **.tsoup** file. The **Source code** downloads are not game packages.
-2. In tsoup!, go to **Library → Import package** and select the downloaded file.
-3. Review the preview, choose **Import / update games**, and check the game's notes and included expansions before playing.
+## Choose your game
 
-The app installer and game packages are separate downloads. You still need the physical board game. Ready rules can be reused for future matches; you do not prepare them again before every game.
+- [Agricola (Revised Edition) (2016)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Agricola-Revised-Edition-2016.tsoup)
+- [Brass: Birmingham (2018)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Brass-Birmingham-2018.tsoup)
+- [Clash of Cultures: Monumental Edition (2021)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Clash-of-Cultures-Monumental-Edition-2021.tsoup)
+- [Commands & Colors: Napoleonics (2010)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Commands-and-Colors-Napoleonics-2010.tsoup)
+- [Concordia Venus (2018)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Concordia-Venus-2018.tsoup)
+- [DUNE Imperium uprising](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/DUNE-Imperium-uprising.tsoup)
+- [Gaia Project (2017)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Gaia-Project-2017.tsoup)
+- [Hansa Teutonica: Big Box (2020)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Hansa-Teutonica-Big-Box-2020.tsoup)
+- [Imperial Struggle (2020)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Imperial-Struggle-2020.tsoup)
+- [MARIA](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/MARIA.tsoup)
+- [Pax Pamir: Second Edition (2019)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Pax-Pamir-Second-Edition-2019.tsoup)
+- [Polis (2020)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Polis-2020.tsoup)
+- [Scythe (2016)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Scythe-2016.tsoup)
+- [Summoner Wars (Second Edition)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Summoner-Wars-Second-Edition.tsoup)
+- [Through the Ages: A New Story of Civilization (2015)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Through-the-Ages-A-New-Story-of-Civilization-2015.tsoup)
+- [Triumph & Tragedy: European Balance of Power 1936-1945 (2015)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Triumph-and-Tragedy-European-Balance-of-Power-1936-1945-2015.tsoup)
+- [Twilight Struggle (2005)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Twilight-Struggle-2005.tsoup)
 
-If your game isn't here yet, prepare your own in tsoup! and share it with other players. The collection will grow over time. Testing varies by game; availability is not a promise that every situation has been tested.
+Can’t find your game? Choose **Library → Add New Board Game** and start with the rulebook. Add any missing card details or maps, then reuse the prepared game for future matches.
 
-[Explore tsoup!](https://tsoup.pages.dev/) · [Ask. Share. Help.](https://www.facebook.com/groups/tsoup.boardgames/)
+These are community play aids. Testing varies by title. Check any disputed move against your edition’s rulebook.
 
-Questions about the app? Use **Ask tsoup!** or the built-in user guide. For private contact: **hey.tsoup@gmail.com**.
+[Website](https://tsoup.pages.dev/) · [Ask. Share. Help. on Facebook](https://www.facebook.com/groups/tsoup.boardgames/) · [hey.tsoup@gmail.com](mailto:hey.tsoup@gmail.com)
