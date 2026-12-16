@@ -20,6 +20,7 @@ Download one **.tsoup** file per game. Each contains the prepared rules for your
 - [Clash of Cultures: Monumental Edition (2021)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Clash-of-Cultures-Monumental-Edition-2021.tsoup)
 - [Commands & Colors: Napoleonics (2010)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Commands-and-Colors-Napoleonics-2010.tsoup)
 - [Concordia Venus (2018)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Concordia-Venus-2018.tsoup)
+- [Cuba Libre (2013)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Cuba.Libre.2013.tsoup) · **NEW** · Added 16 Dec 2026
 - [Dune: Imperium – Uprising](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/DUNE-Imperium-uprising.tsoup)
 - [Gaia Project (2017)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Gaia-Project-2017.tsoup)
 - [Hansa Teutonica: Big Box (2020)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Hansa-Teutonica-Big-Box-2020.tsoup)
