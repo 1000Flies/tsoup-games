@@ -2,6 +2,14 @@
 
 [Browse all game files](https://github.com/1000Flies/tsoup-games/releases/tag/prepared-games-tsoup%21) · [Get the plugin](https://github.com/1000Flies/tsoup/releases/latest)
 
+## You can play games beyond this list
+
+These packages give you a head start. **You can prepare a game from your own collection** without waiting for it to appear here. In tsoup!, choose **Library → Add New Board Game** and add the rulebook. The AI prepares the rules and asks for any missing details, like card text or a map.
+
+Once you’ve tried it at the table, **[share your .tsoup file in the tsoup! Facebook group](https://www.facebook.com/groups/tsoup.boardgames/)** so the next player can jump straight in. You can also [email me](mailto:hey.tsoup@gmail.com).
+
+## Download a prepared game
+
 Download one **.tsoup** file per game. Each contains the prepared rules for your physical copy. You’ll need the [free Windows plugin](https://github.com/1000Flies/tsoup/releases/latest) and a paid ChatGPT or Claude plan.
 
 **Already have the old packages?** Download the new files and import them again. Start a new match to use the updated rules. Saved matches keep their original rules.
@@ -33,8 +41,6 @@ Download one **.tsoup** file per game. Each contains the prepared rules for your
 - [Through the Ages: A New Story of Civilization (2015)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Through-the-Ages-A-New-Story-of-Civilization-2015.tsoup)
 - [Triumph & Tragedy: European Balance of Power 1936-1945 (2015)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Triumph-and-Tragedy-European-Balance-of-Power-1936-1945-2015.tsoup)
 - [Twilight Struggle (2005)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Twilight-Struggle-2005.tsoup)
-
-Can’t find your game? Choose **Library → Add New Board Game** and start with the rulebook. Add any missing card details or maps, then reuse the prepared game for future matches.
 
 These are community play aids. Testing varies by title. Check any disputed move against your edition’s rulebook.
 
