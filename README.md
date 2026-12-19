@@ -23,6 +23,7 @@ Download one **.tsoup** file per game. Each contains the prepared rules for your
 
 ## Choose your game
 
+- [A Gest of Robin Hood (2024)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/A-Gest-of-Robin-Hood-2024.tsoup) · **NEW** · Added 19 Dec 2026
 - [Agricola: Revised Edition (2016)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Agricola-Revised-Edition-2016.tsoup)
 - [Brass: Birmingham (2018)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Brass-Birmingham-2018.tsoup)
 - [Clash of Cultures: Monumental Edition (2021)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Clash-of-Cultures-Monumental-Edition-2021.tsoup)
@@ -41,6 +42,7 @@ Download one **.tsoup** file per game. Each contains the prepared rules for your
 - [Through the Ages: A New Story of Civilization (2015)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Through-the-Ages-A-New-Story-of-Civilization-2015.tsoup)
 - [Triumph & Tragedy: European Balance of Power 1936-1945 (2015)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Triumph-and-Tragedy-European-Balance-of-Power-1936-1945-2015.tsoup)
 - [Twilight Struggle (2005)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Twilight-Struggle-2005.tsoup)
+- [Wir sind das Volk! (2014)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Wir-sind-das-Volk-2014.tsoup) · **NEW** · Added 19 Dec 2026
 
 These are community play aids. Testing varies by title. Check any disputed move against your edition’s rulebook.
 
