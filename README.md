@@ -8,17 +8,21 @@ These packages give you a head start. **You can prepare a game from your own col
 
 Once you’ve tried it at the table, **[share your .tsoup file in the tsoup! Facebook group](https://www.facebook.com/groups/tsoup.boardgames/)** so the next player can jump straight in. You can also [email me](mailto:hey.tsoup@gmail.com).
 
-## Download a prepared game
+## Download games
 
-Download one **.tsoup** file per game. Each contains the prepared rules for your physical copy. You’ll need the [free Windows plugin](https://github.com/1000Flies/tsoup/releases/latest) and a paid ChatGPT or Claude plan.
+**[Download all 23 games (ZIP, 3.8 MB)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/tsoup-all-games.zip)**
+
+Extract the ZIP and import **All-23-games.tsoup** once to add the entire collection. For a single game, use the **Individual games** folder or select a title in the table below.
+
+You’ll need the [free Windows plugin](https://github.com/1000Flies/tsoup/releases/latest) and a paid ChatGPT or Claude plan.
 
 **Already have the old packages?** Download the new files and import them again. Start a new match to use the updated rules. Saved matches keep their original rules.
 
 ## How to play
 
-1. Download the **.tsoup** file for your edition. Keep it as it is.
+1. Download a **.tsoup** file or extract the ZIP first.
 2. Send **Open tsoup!** in a new desktop chat. In ChatGPT Desktop, use **Codex → This computer**.
-3. Choose **Library → Import package**, select the file and review the preview.
+3. Choose **Library → Import package**, select the **.tsoup** file and review the games to import.
 4. Confirm **Import / update games**, then go to **Play → Create match**.
 
 ## Choose your game
@@ -29,6 +33,7 @@ Select a title to download its **.tsoup** file. Each file includes the expansion
 | --- | --- |
 | [A Gest of Robin Hood (2024)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/A-Gest-of-Robin-Hood-2024.tsoup) | — |
 | [Agricola: Revised Edition (2016)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Agricola-Revised-Edition-2016.tsoup) | Artifex (A), Bubulcus (B), Corbarius (C) |
+| [Anachrony: Essential Edition (2017)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Anachrony-Essential-Edition-2017.tsoup) **NEW** | Base game only |
 | [Brass: Birmingham (2018)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Brass-Birmingham-2018.tsoup) | — |
 | [Clash of Cultures: Monumental Edition (2021)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Clash-of-Cultures-Monumental-Edition-2021.tsoup) | *Monumental Edition* · Civilizations, Aztecs |
 | [Commands & Colors: Napoleonics (2010)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Commands-and-Colors-Napoleonics-2010.tsoup) | *Base game* · 15 scenarios |
