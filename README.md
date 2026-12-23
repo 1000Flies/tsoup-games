@@ -23,7 +23,7 @@ Download one **.tsoup** file per game. Each contains the prepared rules for your
 
 ## Choose your game
 
-Select a title to download its **.tsoup** file. The same file includes the rules for the expansions listed alongside it. A dash means no separate expansion is listed.
+Select a title to download its **.tsoup** file. Each file includes the expansions and extras shown next to the title. A dash means no separate expansion is listed.
 
 | Game | Included expansions & extras |
 | --- | --- |
@@ -31,11 +31,11 @@ Select a title to download its **.tsoup** file. The same file includes the rules
 | [Agricola: Revised Edition (2016)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Agricola-Revised-Edition-2016.tsoup) | Artifex (A), Bubulcus (B), Corbarius (C) |
 | [Brass: Birmingham (2018)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Brass-Birmingham-2018.tsoup) | — |
 | [Clash of Cultures: Monumental Edition (2021)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Clash-of-Cultures-Monumental-Edition-2021.tsoup) | *Monumental Edition* · Civilizations, Aztecs |
-| [Commands & Colors: Napoleonics (2010)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Commands-and-Colors-Napoleonics-2010.tsoup) | — |
-| [Concordia Venus (2018)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Concordia-Venus-2018.tsoup) | — |
+| [Commands & Colors: Napoleonics (2010)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Commands-and-Colors-Napoleonics-2010.tsoup) | *Base game* · 15 scenarios |
+| [Concordia Venus (2018)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Concordia-Venus-2018.tsoup) | *Venus maps* · Hellas, Ionium, Cyprus, Imperium |
 | [Cuba Libre (2013)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Cuba.Libre.2013.tsoup) | — |
 | [Cyclades (2009)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Cyclades-2009.tsoup) **NEW** | Hades, Titans |
-| [Dune: Imperium – Uprising](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/DUNE-Imperium-uprising.tsoup) | Bloodlines |
+| [Dune: Imperium – Uprising](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/DUNE-Imperium-uprising.tsoup) | Bloodlines<br>*Optional modules* · CHOAM, Bloodlines Tech |
 | [Gaia Project (2017)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Gaia-Project-2017.tsoup) | — |
 | [Hansa Teutonica: Big Box (2020)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Hansa-Teutonica-Big-Box-2020.tsoup) | *Big Box maps* · The Eastern Hanseatic League, Britannia<br>*Modules* · Mission Cards, Emperor’s Favour |
 | [Imperial Struggle (2020)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Imperial-Struggle-2020.tsoup) | — |
@@ -43,11 +43,11 @@ Select a title to download its **.tsoup** file. The same file includes the rules
 | [MARIA](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/MARIA.tsoup) | — |
 | [Pax Pamir: Second Edition (2019)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Pax-Pamir-Second-Edition-2019.tsoup) | — |
 | [Polis (2020)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Polis-2020.tsoup) | — |
-| [Scythe (2016)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Scythe-2016.tsoup) | Invaders from Afar |
-| [Summoner Wars: Second Edition](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Summoner-Wars-Second-Edition.tsoup) | — |
+| [Scythe (2016)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Scythe-2016.tsoup) | Invaders from Afar + all 24 original promo cards |
+| [Summoner Wars: Second Edition](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Summoner-Wars-Second-Edition.tsoup) | Card reference for all 32 factions released as of 23 Dec 2026 |
 | [Through the Ages: A New Story of Civilization (2015)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Through-the-Ages-A-New-Story-of-Civilization-2015.tsoup) | — |
-| [Triumph & Tragedy: European Balance of Power 1936-1945 (2015)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Triumph-and-Tragedy-European-Balance-of-Power-1936-1945-2015.tsoup) | — |
-| [Twilight Struggle (2005)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Twilight-Struggle-2005.tsoup) | — |
+| [Triumph & Tragedy: European Balance of Power 1936-1945 (2015)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Triumph-and-Tragedy-European-Balance-of-Power-1936-1945-2015.tsoup) | *Base game* · 1939 short scenario |
+| [Twilight Struggle (2005)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Twilight-Struggle-2005.tsoup) | *Optional content* · 7 cards, Chinese Civil War variant, Late War scenario |
 | [Wir sind das Volk! (2014)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/Wir-sind-das-Volk-2014.tsoup) | — |
 
 These are community play aids. Testing varies by title. Check any disputed move against your edition’s rulebook.
