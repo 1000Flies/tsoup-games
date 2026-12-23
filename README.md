@@ -10,20 +10,20 @@ Once you’ve tried it at the table, **[share your .tsoup file in the tsoup! Fac
 
 ## Download games
 
-**[Download all 23 games (ZIP, 3.8 MB)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/tsoup-all-games.zip)**
+**[Download all 23 games (.tsoup, 1.9 MB)](https://github.com/1000Flies/tsoup-games/releases/download/prepared-games-tsoup%21/All-23-games.tsoup)**
 
-Extract the ZIP and import **All-23-games.tsoup** once to add the entire collection. For a single game, use the **Individual games** folder or select a title in the table below.
+You can **import and export multiple games in a single .tsoup file**. Download the whole collection above or pick a game from the table below.
 
 You’ll need the [free Windows plugin](https://github.com/1000Flies/tsoup/releases/latest) and a paid ChatGPT or Claude plan.
 
-**Already have the old packages?** Download the new files and import them again. Start a new match to use the updated rules. Saved matches keep their original rules.
+## Import and export games
 
-## How to play
+Send **Open tsoup!** in a new desktop chat. In ChatGPT Desktop, use **Codex → This computer**.
 
-1. Download a **.tsoup** file or extract the ZIP first.
-2. Send **Open tsoup!** in a new desktop chat. In ChatGPT Desktop, use **Codex → This computer**.
-3. Choose **Library → Import package**, select the **.tsoup** file and review the games to import.
-4. Confirm **Import / update games**, then go to **Play → Create match**.
+- **Import** · Open **Library → Import package** and choose the **.tsoup** file. Select all games or just the ones you want, then click **Import / update games**.
+- **Export** · Open **Library → Export games**, select the games you want to share and click **Export games** to save them in one file.
+
+Importing an existing game replaces its rules in your library. Saved matches keep their original rules. To play with the updated rules, choose **Play → Create match**.
 
 ## Choose your game
 
